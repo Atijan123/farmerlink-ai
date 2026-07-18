@@ -1,0 +1,1 @@
+export default function Home() { return <main className="flex min-h-screen items-center justify-center px-6 text-center"><p className="max-w-md text-lg leading-8 text-stone-600">Farmers never see this page directly — they interact with FarmerLink AI through WhatsApp.</p></main>; }
